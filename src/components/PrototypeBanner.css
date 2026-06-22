@@ -1,0 +1,59 @@
+.proto-banner {
+  background: #F8F1E9;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.proto-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 44px;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.proto-banner-icon {
+  flex-shrink: 0;
+  color: var(--color-copper);
+}
+
+.proto-banner-label {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-espresso);
+  white-space: nowrap;
+}
+
+.proto-banner-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--color-border);
+  flex-shrink: 0;
+}
+
+.proto-banner-text {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .proto-banner-inner {
+    height: auto;
+    min-height: 44px;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .proto-banner-divider {
+    display: none;
+  }
+
+  .proto-banner-text {
+    white-space: normal;
+    text-align: center;
+    width: 100%;
+    font-size: 0.75rem;
+  }
+}
