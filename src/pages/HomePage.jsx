@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { ShoppingCart, CheckCircle } from 'lucide-react';
 import products from '../data/products';
 import { useCart } from '../context/CartContext';
+import Carousel from '../components/Carousel';
 import logoSrc from '../assets/zrfco-logo.jpg';
 import heroImage from '../assets/hero-image.png';
 import './HomePage.css';
@@ -92,6 +93,8 @@ export default function HomePage({ searchQuery, onSearchChange }) {
           EXPLORE PEPTIDES
         </button>
       </section>
+
+      <Carousel />
 
       <nav className="categories-bar" aria-label="Product categories">
         {categories.map(cat => (

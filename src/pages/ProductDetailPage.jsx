@@ -76,7 +76,7 @@ export default function ProductDetailPage() {
               {product.inStock ? 'IN STOCK' : 'OUT OF STOCK'}
             </div>
             
-            <h1 className="product-title">{product.name}</h1>
+            <h1 className="product-detail-title">{product.name}</h1>
             <p className="product-price">RM {product.price.toFixed(2)}</p>
             
             <div className="accordion-divider" style={{ margin: '1rem 0 2rem' }}></div>
